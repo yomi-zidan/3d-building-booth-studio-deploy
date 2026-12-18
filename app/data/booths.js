@@ -9,7 +9,7 @@ export const booths = [
       "A compact and modern exhibition booth suitable for small exhibition spaces.",
     size: "3 × 3 m",
     image: "/booths/booth-01.jpg",
-    model: "/models/0booth022test.fbx",
+    model: "https://huggingface.co/YomnaaZ/3d-building-assets/resolve/main/0booth022test.fbx",
   },
   {
     id: "booth-02",
@@ -20,7 +20,7 @@ export const booths = [
       "A spacious exhibition booth with additional display and branding areas.",
     size: "6 × 3 m",
     image: "/booths/booth-02.jpg",
-    model: "/models/0booth022test.fbx",
+    model: "https://huggingface.co/YomnaaZ/3d-building-assets/resolve/main/0booth022test.fbx",
   },
   {
     id: "booth-03",
@@ -31,7 +31,7 @@ export const booths = [
       "A large exhibition booth designed for premium brand presentations and interactive experiences.",
     size: "6 × 6 m",
     image: "/booths/booth-03.jpg",
-    model: "/models/0booth022test.fbx",
+    model: "https://huggingface.co/YomnaaZ/3d-building-assets/resolve/main/0booth022test.fbx",
   },
 ];
 
